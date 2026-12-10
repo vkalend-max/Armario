@@ -25,7 +25,11 @@ public class Gui {
      */
     public static int leerOpcion() {
         // TODO: 11 - Muestra el mensaje que pide una opción y lee utilizando un scanner la opción.
-        return 0;
+        Scanner sc = new Scanner(System.in);
+        mostrarMenu();
+        System.out.print("Elige tu opcion: ");
+        int mn = Integer.parseInt(sc.nextLine());
+        return mn;
     }
 
     /**
