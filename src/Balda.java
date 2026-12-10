@@ -33,8 +33,16 @@ public class Balda {
      * @return
      */
     public Celda getCelda(int numeroCelda) {
-        // TODO: 62 - Devuelve la referencia al atributo que se corresponde con el parámetro (utiliza switch)
-        return null;
+        // TODO: 62 - Devuelve la referencia al atributo que se corresponde
+        //  con el parámetro (utiliza switch)
+        switch (numeroCelda){
+            case 1: return celda1;
+            case 2: return celda2;
+            case 3: return celda3;
+            case 4: return celda4;
+            case 5: return celda5;
+            default: return null;
+        }
     }
 
     /**
