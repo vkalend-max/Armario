@@ -11,7 +11,8 @@ public class Posicion {
     }
 
     public Posicion() {
-        // TODO: 42 - Constructor sin parámetros que inicializa la balda y la celda a 0 utilizando this().
+        // TODO: 42 - Constructor sin parámetros que inicializa la balda y la celda a 0 utilizando
+        //  this().
     }
 
     // region getter y setter
